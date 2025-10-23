@@ -1,0 +1,12 @@
+
+div p {
+  color: red; /* solo los <p> que estén dentro de un <div> */
+}
+
+h2 + p {
+  color: green; /* solo el <p> que está justo después de un <h2> */
+}
+
+h2 ~ p {
+  color: purple;
+}
