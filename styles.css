@@ -2,11 +2,9 @@ h1{
   text-align: center;
     color: blue;
 }
-
 p::first-line {
   font-weight: bold;
 }
-
 p::first-letter {
   font-size: 3em;
   font-family: "Old English Text MT","Goudy Old Style"  , serif;
@@ -15,18 +13,15 @@ p::first-letter {
   margin-right: 8px;
   color: darkred;
 }
-
 ::selection {
   background: yellow;
   color: red;
 }
-
 .servicios {
     text-align: center;
     font-size: 24px;
     font-weight: bold;
 }
-
 .servicios::before {
     content: "--->";
     color: blue;

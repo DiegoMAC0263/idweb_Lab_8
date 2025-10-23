@@ -1,49 +1,34 @@
-/* estilos para los estados de los enlaces
-	 Orden correcto: LVHA (link, visited, hover, active)
-*/
-
+/* Estilos generales para los enlaces */
 a {
 	text-decoration: none;
 	padding: 4px 6px;
 	border-radius: 4px;
 	transition: color 120ms ease, background-color 120ms ease;
 }
-
-/* Enlaces no visitados: texto verde, fondo muy claro verde */
 a:link {
-	color: #0a8a2a; /* verde */
-	background-color: #e6f7ec; /* fondo verde claro */
+	color: #0a8a2a;
+	background-color: #e6f7ec;
 }
-
-/* Enlaces visitados: texto morado, fondo lavanda */
 a:visited {
-	color: #5e2a7e; /* morado */
-	background-color: #f3e9fb; /* fondo lavanda claro */
+	color: #5e2a7e;
+	background-color: #f3e9fb;
 }
-
-/* Hover (cuando el mouse pasa por encima): texto rojo, fondo rosado claro */
 a:hover {
-	color: #c21807; /* rojo */
-	background-color: #ffecec; /* fondo rojo muy claro */
+	color: #c21807;
+	background-color: #ffecec;
 }
-
-/* Active (cuando se presiona el enlace): texto naranja, fondo crema/naranja claro */
 a:active {
-	color: #ff6a00; /* naranja */
-	background-color: #fff2e6; /* fondo naranja/crema */
+	color: #ff6a00;
+	background-color: #fff2e6;
 }
-
-/* Opcional: estilo de la lista para que se vea mejor */
 body {
 	font-family: Arial, sans-serif;
 	padding: 20px;
 }
-
 ul {
 	list-style: disc inside;
 	padding-left: 0;
 }
-
 li {
 	margin: 8px 0;
 }
